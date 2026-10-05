@@ -1,27 +1,29 @@
-## Локальный запуск проекта
+[RUS](docs/README.ru.md)
 
-1. Скачать и установить Node.js с [официального сайта](https://nodejs.org/en/download)
-2. Открыть проект в Visual Studio Code, JetBrains или другой IDE на ваш выбор
-3. Вписать в терминал команды:
+## Running the project locally
+
+1. Download and install Node.js from the [official website](https://nodejs.org/en/download)
+2. Open the project in Visual Studio Code, JetBrains, or another IDE of your choice
+3. Enter the following commands in the terminal:
 ```
 npm install
 npm install @reduxjs/toolkit react-redux
 npm run dev
 ```
-4. После этого в терминале появится ссылка на localhost. Перейдите по ней с зажатым Ctrl.
+4. A localhost link will appear in the terminal; click it while holding down the Ctrl key.
 
-## Принципы работы проекта
-Проект создан на React + Vite с использованием TypeScript и JavaScript.
-Стоп-лист реализован через Redux Toolkit, а не через локальный useState, чтобы состояние было доступно сразу в нескольких независимых компонентах (MenuList, StopList) без пробрасывания пропсов через дерево. 
-Поиск и фильтрация (по категории и без учёта регистра) сделаны через filter() на чистых данных при каждом рендере — это самый простой и предсказуемый вариант для такого объёма данных.
+## Project principles
+The project is built using React and Vite, with TypeScript and JavaScript.
+The "stop list" is implemented using Redux Toolkit rather than local `useState` so that the state is accessible across multiple independent components (`MenuList`, `StopList`) without prop drilling.
+Search and filtering (by category and case-insensitive) are performed using `filter()` on the raw data during every render—this is the simplest and most predictable approach for this volume of data.
 
-При вводе некорректного времени возврата (например, вне допустимых лимитов) система автоматически устанавливает максимальное значение (23 и 59 соответственно). Требуется согласовать данный подход с заказчиком и обсудить альтернативные решения.
+If an invalid return time is entered (e.g., outside allowed limits), the system automatically sets the value to the maximum (23 and 59, respectively). This approach needs to be agreed upon with the client, and alternative solutions should be discussed.
 
-## Что не успел реализовать
-Весь предусмотренный ТЗ функционал реализован в полном объёме. Возможные дальнейшие улучшения относятся исключительно к дополнительным и косметическим доработкам, не влияющим на основные задачи проекта. 
-К таковым относятся:
-1. Добавить анимацию закрытия модального окна и добавления блюда в стоп-лист
-2. Настроить, чтобы в карточках и панелях элементы располагались одинаково по вертикали
-3. Провести unit-тестирование
+## Features not yet implemented
+All functionality specified in the technical requirements has been fully implemented. Potential future improvements are limited to additional features and cosmetic tweaks that do not affect the project's core objectives.
+These include:
+1. Adding animations for closing the modal window and adding a dish to the stop list
+2. Aligning elements vertically within cards and panels
+3. Conducting unit testing
 
-и т. д.
+etc.
