@@ -7,7 +7,7 @@ function App() {
     <>
       <main>
         <h1>СТОП-ЛИСТ КУХНИ</h1>
-        <h3>Сделал Лев Хрущов для Coperto™ :3</h3>  
+        <h3>Сделал: Лев Хрущов</h3>  
 
         <div className="main-section">
           <MenuList/>
